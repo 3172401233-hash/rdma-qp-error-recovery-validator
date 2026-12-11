@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rdma-qp-error-recovery-validator"
+version = "1.0.0"
+description = "Deterministic standard-library validator for generation-fenced RDMA QP recovery"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "RDMA Recovery Validator" }]
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["rdma_qp_recovery_validator*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"
